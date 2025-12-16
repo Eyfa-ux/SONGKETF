@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>SONGKET</title>
+	<meta name="LANGUAGE OF SONGKET" content="Exploring Songket Tradition">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<style type="text/css">
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&family=Noto+Serif+KR:wght@200..900&display=swap')
+    
+   body{ 
+		  font-weight: 500;
+		  font-size: 18px;
+		  line-height: 1.6;
+		   margin: 0;
+		   padding: 0;
+		   overflow-x: hidden;
+		   max-width: 2000px;
+		   margin-inline: auto;
+		   padding-inline: min(5vw, 80px);;
+		}
+	body, h1, h2, h3, h4, h5, h6, p, ol, ul{
+		margin: 0; padding: 0;}
+	section{}
+	p{
+		margin: 20px 0px;}
+	em{
+		font-style: normal;
+		font-weight: bold;
+		color: white;
+	    font-size:26px}
+	img{width: 100%}
+	strong {
+		font-weight: bold; 
+		font-size: 1.5rem;}
+	ul{list-style: none;}
+	ul li a{
+		text-decoration: none; 
+		display:block; 
+		padding:8px 12px; c
+		olor:white;}
+	ul li a:hover{
+		background: white; 
+		color: black; 
+		transition: all 1s;}
+	header{padding: 0px 0px}
+	header p{
+		font-size: 3rem; 
+		color: white; 
+		font-weight: bold;}
+	video{
+		width: 100%; 
+		position: relative;}
+	.intro{
+		display: flex; 
+		padding: 350px 0px;}
+    .baju{
+    	background:url(Bg-Info.jpg); 
+    	background-size: contain; 
+    	padding: 85px 0px; 
+    	margin: 0px;
+    	padding-right: 50px; 
+    	height:100%;}
+	.header{
+		display: flex; 
+		justify-content: space-between; 
+		align-items: center;
+		padding: 20px}
+	.header a { 
+		margin-left: 35px; 
+		margin-right: auto; 
+		color: white; 
+		font-family: "Aboreto", sans-serif;
+		font-size: 17px; 
+		text-decoration: none;}
+	.sec-pattern{
+		margin-left: 20px; 
+		margin-left: auto; 
+		background-color: black;}
+	.h1-a{
+		font-weight: 3rem; 
+		padding-top: 300px;
+		margin: auto; 
+		text-align: center; 
+		font-size: 70px;}
+	.h1-b{
+		margin-left: 200px; 
+		margin-right: 200px;
+		padding-top: 30px; 
+		padding-bottom: 100px; 
+		font-size: 27px; 
+		font-weight: 1.5rem; 
+		padding-bottom: 300px;}
+	.h2-intro{
+		text-align:center; 
+		color:white;
+		padding: 200px 0px;}
+	.h2-a{padding:50px 0px}
+	.h2-b{
+		font-size:27px; 
+		margin-left: 250px; 
+		margin-right: 250px; 
+		text-align: center;}
+	.h3-deco1{
+		width:30%;;
+		position: relative;
+		top: 20px;
+		left: 400px}
+	.h3-deco2{
+		width: 30%;
+		position: relative;
+		bottom: 20px;
+		left: 400px}
+	.h3{
+		text-align: center;
+		padding: 50px 0px;}
+	.h3-b{
+		color:white; 
+		margin-left: 50px;
+		margin-right: 50px; 
+		font-size: 25px;}
+	.corak-position{
+		width:100%; 
+		position: relative;
+		bottom:20px;
+		z-index: 9999;}
+	.video-position{
+		mask-image:linear-gradient(transparent, yellow);}
+	.menu{
+		justify-content: end; 
+		margin-right: 20px;}
+	.btn {
+		background-color: black; 
+		border: none; 
+		color: white; 
+		padding: 12px 30px; 
+		text-align: center; 
+		margin: 3px 1px; 
+		transition: 0.3s;}
+	.btn:hover {
+		background-color: white; 
+		color: black;}
+	.bg-white{background: white;}
+	.bg-black{background: black;}
+	.white{color: white;}
+	.black{color: black;}
+	.small-pattern{
+		width: 30%; 
+		justify-content: space-between;}
+	.logo{
+		width: 3%; 
+		justify-content: start;}
+	.title{
+		font-size: 50px; 
+		font-weight:1.5rem; 
+		margin-left:50px; 
+		padding: 0px;
+		z-index: 9999;
+		position: relative;}
+	.subtitle{
+		font-size: 35px; 
+		font-weight:2rem; 
+		margin-left:50px; 
+		padding: 10px; 
+		z-index: 9999;
+		position: relative;}
+	.tanjak{
+		width: 60%; 
+		margin-left: 560px;
+		position: relative; 
+		bottom: 450px;}
+	.bg-cover{
+		padding-top: 100px; 
+		background-color: black;}
+	.container {
+		margin-left: 50px; 
+		margin-right: 50px; 
+		justify-content: center;}
+	.row:after {
+		content: ""; 
+		display: table; 
+		clear: both}
+	.column-66 {padding: 20px;}
+	.column-33 {padding: 20px;}
+	.large-font {font-size: 38px;}
+	.xlarge-font {font-size: 54px}
+	img {
+		height: auto; 
+		max-width: 100%;}
+    @media screen and (max-width: 1000px) {
+  	.column-66,.column-33 {
+  		width: 100%; 
+  		margin: auto;
+  		display: flex; 
+  		justify-content: space-between;}}
+	.autorotate{
+		animation: autoRotateAnimation; 
+		animation-timeline: view();}
+	@keyframes autoRotateAnimation{
+		from{ transform:rotate(0deg); }
+		to{transform: rotate(360deg);}
+	}
+	.autorotate2{
+		animation: autoRotateAnimation 3s linear infinite;}
+	@keyframes autoRotateAnimation{
+		from{ transform:rotate(0deg); }
+		to{transform: rotate(360deg);}
+	}
+	.bunga{
+		width:20%;
+		margin-left: 400px;
+		margin-right: 400px;}
+	.corak1 {
+		animation: floatUpDown;
+		animation: 4s ease-in-out 0s infinite normal none running floatUpDown;}
+	@keyframes floatUpDown{
+		0% {transform: translateY(0px);} 
+		50% {transform: translateY(-25px);}
+		100% {transform: translateY(0px);}
+	}
+	.corak2 {animation: autoRotateAnimation; }
+	@keyframes autoRotateAnimation{
+		from{transform: rotate(0deg);} 
+		to{transform: rotate(80deg);}
+	}
+	.container-logo {
+		position: relative;
+		width: 100%;
+		height: 400px;
+		display: flex;
+		justify-content: center;
+		align-items: center;}
+	.side {
+		position: absolute;
+		width: 180px;
+		top: 50%;
+		transform: translateY(-50%);
+		opacity: 0;}
+	.left {
+		left: 50%;
+		animation: slideLeft 1.5s ease forwards;
+		animation-timeline: view();}
+	.right {
+		right: 50%;
+		animation: slideRight 1.5s ease forwards;
+		animation-timeline: view();}
+	@keyframes slideLeft {
+    0% {transform: translate(-50%, -50%);opacity: 0;}
+    40% {opacity: 1;}
+    100% {transform: translate(-450px, -50%);opacity: 1;}}
+    @keyframes slideRight {
+    0% {transform: translate(50%, -50%);opacity: 0;}
+    40% {opacity: 1;}
+    100% {transform: translate(450px, -50%);opacity: 1;}}
+    .autoShow{
+    	animation: autoShowAnimation both;
+    	animation-timeline: view(70% 20%);
+    }
+    @keyframes autoShowAnimation{
+    	from{
+    		opacity: 0;
+    		transition: translateX(200px) scale(0.3);
+    	}
+    	to{
+    		opacity: 1;
+    		transition: translateX(0) scale(1);
+    	}
+    }
+    .autoShow2{
+    	animation: autoShowAnimation 1s ease forwards;animation-timeline: view();
+    }
+    @keyframes autoShowAnimation{
+    	from{
+    		opacity: 0;
+    		transition: translateX(-30px);
+    	}
+    	to{
+    		opacity: 1;
+    		transition: translateX(0);
+    	}
+    }
+    .footer{
+    	text-align: center; 
+    	position: relative; 
+    	color: white; 
+    	margin: 0; 
+    	border-top: 2px solid white; 
+    	padding: 20px;}
+    .motif-wrapper {
+    	display: flex;
+    	justify-content: space-between;
+    	align-items: center;
+    	width: 100%;
+    	padding: 90px 60px;
+    	position: relative;}
+    .motif-column {
+    	display: flex;
+    	flex-direction: column;
+    	gap: 40px;}
+    .motif-column img {width: 450px;}
+    .motif-column img.small {width: 150px;}
+    .motif-center {
+    	text-align: center;
+    	color: white;
+    	max-width: 600px;}
+    .autorotate {transform: rotate(180deg);}
+
+		
+	</style>
+</head>
+<body>
+      <header>
+      	<nav>
+	      <ul class="header a bg-black">
+	      	<div class="logo">
+	      	  <a><img src="logo.png"></a>
+	      	</div>
+	      	<div class="menu">
+	      	  <a class="btn" href="#">HOME</a>
+	      	  <a class="btn" href="#">MENU</a>
+	      	  <a class="btn" href="#">ABOUT</a>
+	      	</div>
+	      </ul>
+	    </nav>
+	    </header>
+	    <section class="bg-cover"> 
+	    	<div class="title white">
+        		<h1>THE LANGUAGE<br> OF SONGKET</h1>
+        	</div>
+        	<div class="subtitle white">
+        		<p>Each Weave Embodies The Soul of Malay<br> Tradition and Craftsmanship</p>
+	      	</div>
+	      	<div class="tanjak">
+	    		<img src="tanjak.png">
+	    	</div>
+	    	<div class="container-logo">
+	    		<img src="Intro Ani Rotate.png" class="bunga autorotate">
+				<img src="Intro Ani(L).png" class="side left">
+	    		<img src="Intro Ani(R).png" class="side right">
+			</div>
+    	</section>
+      	<section class="sec-pattern">
+      		<div class="container autoShow">
+	      		<div class="white xlarge-font">
+	      			<h1 class="h1-a">WHAT IS SONGKET</h2>
+	      		</div>
+	      		<div class="white">
+	      			<p class="h1-b">Songket is a traditional Malaysian handwoven fabric made from silk or cotton, patterned with gold or silver threads. Derived from the Malay word <strong>“sungkit”</strong> meaning <strong>“to hook”</strong>, the name reflects its weaving method of hooking and slipping metallic threads into the fabric.</p>
+	      		</div>
+	   		</div>
+      		<div class="video-position"><video src="weave.mp4" autoplay muted loop></video></div>
+      	</section>
+      	<section class="bg-black">
+      		<div>
+      		<div class="corak-position">
+	   			<img src="corak.png">
+	   		</div>
+    		<div class="h2-intro autoShow">
+      			<div class="xlarge-font">
+  					<h2 class="h2-a">SONGKET PATTERN</h2>
+  				</div>
+  				<div class="h2-b">
+ 					<p>The elaborate motifs on songket fabric are heavily inspired by the natural surroundings.<br> Common patterns include geometric shapes and organic elements like flowers, birds, insects, and fruits, with designs often reflecting local philosophies and beliefs.</p>
+				</div>
+			</div>
+		</div>
+	<div class="autoShow" style="position:relative; display:flex;justify-content: space-between;">
+		<div style="position:relative;left: 100px; z-index: 9999;">
+		<div class="motif-column">
+				        <img src="Bintang Deco.png" class="autorotate2">
+				        <img src="Bintang Deco.png" class="autorotate2 small">
+				        <img src="Bintang Deco.png" class="autorotate2">
+				    </div>
+		</div>
+		<div>
+			<div class="h3-deco1">
+      			<img src="Bintang (U).png">
+			</div>
+			<div class="h3">
+      			<h3 class="large-font white"><b>STAR WITH LARGE CHEST MOTIF</b></h3>
+      	    	<p class="h3-b">This motif is interpreted as a symbol of well-being and peace in living together. This symbol is also associated with<em> hope and balance</em>, and reflects good character, polite words, and peaceful life in a community.</p>
+			</div>
+    		<div class="h3-deco2">
+        		<img src="Bintang (D).png">
+    		</div>
+    	</div>
+    		<div style="position: relative; right: 100px;">
+    		<div style="transform: scaleX(-1); display: flex;">
+    			<div class="motif-column">
+				 <img src="Bintang Deco.png" class="autorotate2">
+				 <img src="Bintang Deco.png" class="autorotate2 small">
+				 <img src="Bintang Deco.png" class="autorotate2">
+			</div>
+    	</div>
+			</div>
+    </div>
+	</div>
+			<div class="autoShow" style="display:flex;justify-content: space-between; padding: 100px 0px;">
+  				<div class="corak1" style="width:70%; padding-top: 350px;">
+        			<img src="Bunga Kanan.png">
+    			</div>
+    			<div>
+    				<div style="width:40%; margin-left: 260px;margin-right: 250px; padding-top: 200px;">
+						<img src="Bunga(A).png">
+					</div>
+    				<div style="text-align: center;">
+      					<h1 class="large-font" style="color:white;margin-left: 100px;"><b>BOUQUET MOTIF</b></h1>
+      		   	 		<p style="color:white; margin-left: 100px;margin-right: 10px; font-size: 25px;">The motif symbolizes love, purity, and refinement of character, as well as friendship and brotherhood. This motif is comes from flora such as flowers, often used to represent <em>beauty, happiness, and fertility.</em></p>
+      				</div>
+      				<div style="width:40%; margin-left: 280px;margin-right: 200px; padding-bottom: 200px;">
+						<img src="Bunga(B).png">
+					</div>
+				</div>
+    			<div class="corak1" style="width:70%;; padding-top: 350px; margin-left: 50px;">
+        			<img src="Bunga Kiri.png">
+    			</div>
+  				</div>
+			</div>
+			<div>
+  				<div class="autoShow" style="display:flex;justify-content: space-between; padding: 100px 0px;">
+  					<div class="corak1" style="width:40%;padding-top: 100px; margin-left: 50px;">
+        				<img src="Sanding.png">
+    				</div>
+    				<div>
+    					<div style="width:30%; margin-left: 360px;margin-right: 300px; padding-bottom: 30px;">
+							<img src="Sanding(A).png">
+						</div>
+    				<div style="text-align: center; margin: auto;">
+      					<h1 class="large-font" style="color:white;"><b>SIDE-BY-SIDE BOUQUET MOTIF</b></h1>
+      		    		<p style="color:white; margin-left: 100px;margin-right: 100px; font-size: 25px;">This motif refers to the hope of having an equal and corresponding position financially and spiritually, as well as symbolizing <em style="font-size:26px">peace and success.</em> This motif is usually found in Malay carving and weaving as a philosophy that teaches equality and harmony.</p>
+      				</div>
+      				<div style="width:30%; margin-left: 360px;margin-right: 300px; padding-top: 30px;">
+						<img src="Sanding(B).png">
+					</div>
+				</div>
+    				<div class="corak1" style="width:40%; margin-right: 50px; padding-top: 100px;">
+        				<img src="Sanding.png">
+    				</div>
+  				</div>
+			</div>
+      		<div style="background: url(malay.jpg); background-size: cover; padding: 350px 0px; background-attachment: fixed;mask-image:linear-gradient(transparent, yellow);">
+      			<div>
+	      			<h5 style="font-style: bold; color: white; font-size: 130px; margin-left: 50px; position: relative; top: 300px; text-align: left;">MALAY<br>HERITAGE</h5>
+	      		</div>
+	   		</div>
+      	</section>
+      	<section class="baju">
+      		<div class="autoShow" style="width: 35%; top:385px;position: relative;">
+      			<img src="Red.png">
+      		</div>
+      		<div class="large-font autoShow">
+      			<p style="text-align: left; margin-left: 600px; margin-right: 100px; position: relative; bottom: 260px;">This intricate craft produces a luxurious textile once reserved for royalty, now proudly worn during weddings, festivals, and formal occasions.</p>
+      		</div>
+      		<div>
+      			<p class="autoShow" style="font-size: 27px; text-align:left;margin-left: 50px; margin-right: 700px; position: relative; top: 800px;">A single piece of handwoven songket typically takes one week to six months to complete, with most traditional sarongs averaging two to three months; the exact duration depends on the complexity of the motifs, material quality, and the weaver's skill using the time-intensive supplementary weft technique.</p>
+      		</div>
+      		<div style="width: 103.5%;position: relative;top:50px;">
+      			<img src="Kain.png">
+      		</div>
+      		<div>
+      			<p style="font-size: 27px; text-align:left; margin-left: 800px; position: relative; bottom: 700px; color: white;">Songket prices vary widely: machine-woven versions cost about RM50–RM200 per meter, traditional handwoven pieces range from RM300–RM3,000, and premium heritage songket can exceed RM5,000. The cost mainly depends on the materials, weaving technique, and complexity of the motifs.</p>
+      		</div>
+      		<div class="xlarge-font">
+      			<p style="text-align: center;color: white;">SONGKET ATTIRE</p>
+      		</div>
+      	</section>
+		<section class="bg-black">
+  			<div class="autoShow2" style="display: flex; justify-content: space-between;">
+      			<div style="margin-right:600px;margin-left: 100px; border: 2px solid white;border-radius: 15px;">
+      				<p style=" font-size:25px;justify-content: start; margin: 50px; color: white;">The songket fabric is used as the sampin, a short sarong worn over trousers and a Baju Melayu. Its colors should complement the main outfit, and the look is traditionally completed with a songkok or tanjak for a smart and respectful appearance at formal or cultural events.</p>
+      			</div>
+  			</div>
+  			<div style="width: 80%; margin: auto;">
+      			<img src="Attire Songket.png">
+  			</div>
+  			<div class="autoShow2" style="margin-left:700px;margin-right: 100px; border: 2px solid white; border-radius: 15px;">
+      			<p style="font-size: 25px;justify-content: end;margin:50px; color: white;">Songket is often tailored into a modest Baju Kurung or Baju Kebaya, featuring a loose blouse and long skirt, usually paired with a headscarf or shawl for Muslim women or during formal and religious occasions.</p>
+      		</div>
+      		<div style="padding-top: 200px;">
+  				<div class="container-logo">
+    				<img src="Intro Ani Rotate.png" class="bunga autorotate">
+					<img src="Intro Ani(L).png" class="side left">
+    				<img src="Intro Ani(R).png" class="side right">
+  				</div>
+			</div>
+ 		</div>
+		</section>
+		<footer class="bg-black">
+      		<nav style="padding-bottom: 100px;padding-top: 30px; margin-left: 20px;">
+      			<div style="width: 12%; padding-bottom: 15px; position:relative; bottom: -220px; margin-left: 90px;">
+	    				<img src="Footer.png">
+	    			<div style="padding: 20px;">
+	    				<img src="icon.png">
+	    			</div>
+	    		</div>
+      		  <ul>
+	    		<div style="display:flex; justify-content:space-between; color: white; margin-left: 200px; margin-right: 200px; padding-top: 15px;">
+	    		<div style="padding: 10px 0px">
+		    		</div>
+		    			<div>
+				      	  <a><strong>ABOUT US</strong></a>
+				      	  <p>Home</p>
+				      	  <p>Careers</p>
+				      	  <p>Term Policy</p>
+				      	  <p>Privacy Policy</p>
+				      	 </div>
+				      	 <div>
+				      	  <a><strong>CONTENT</strong></a>
+				      	  <p>Songket</p>
+				      	  <p>Weave</p>
+				      	  <p>Pattern</p>
+				      	</div>
+				      	 <div>
+				      	  <a><strong>CONTACT</strong></a>
+				      	  <p>Seoul National Univ. of<br> Science & Tech</p>
+				      	  <p>eyfa1312@gmail.com</p>
+				      	  <p>010-4483-3312</p>
+				      	 </div>
+				  </ul>
+				    	<div style="color: white;display: flex; text-align: left;justify-content: space-around; margin-right: 550px; padding-top: 40px;">
+				      	<div>
+				      	  <a><strong>LOCATION</strong></a>
+				      	  <p>Kuala Lumpur</p>
+				      	  <p>Kelantan</p>
+				      	  <p>Terengganu</p>
+				      	</div>
+				      	<div>
+				      	  <a><strong>SERVICES</strong></a>
+				      	  <p>Handwoven</p>
+				      	  <p>Digital Print</p>
+				      	  <p>Prices</p>
+				      	</div>
+				      	<div style="margin-left: 10px;">
+				      		<a><strong>DESIGN</strong></a>
+				      	  	<p>25100962<br>다리엘라</p>
+			      		</div>
+	      			</div>
+	    		</nav>
+      		<div>
+      	   		<p class="footer">Copyright © 2025 다리엘라. All rights reserved.</p>
+      		</div>
+      	</footer>
+	</body>
+</html>
